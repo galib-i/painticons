@@ -24663,4 +24663,8 @@
   <item component="ComponentInfo{com.embrain.panelpower/com.embrain.panelpower.SplashActivity}" drawable="macromill" name="패널파워 ~~ Panel Power" />
   <item component="ComponentInfo{com.socialapps.homeplus/com.socialapps.homeplus.activity.intro.IntroActivity}" drawable="home_plus" name="홈플러스 ~~ Home Plus" />
   <item component="ComponentInfo{kr.co.hkfire.cyber/kr.co.hkfire.cyber.activity.IntroActivity}" drawable="heungkuk_fire" name="흥국화재 ~~ Heungkuk Fire" />
+  <item component="ComponentInfo{com.bokabord/com.bokabord.MainActivity}" drawable="bokabord" name="BokaBord" />
+  <item component="ComponentInfo{com.anthonyla.paperize/com.anthonyla.paperize.feature.wallpaper.presentation.MainActivity}" drawable="paperize" name="Paperize" />
+  <item component="ComponentInfo{com.anthonyla.paperize/com.anthonyla.paperize.presentation.MainActivity}" drawable="paperize" name="Paperize" />
+  <item component="ComponentInfo{dev.vulcanlauncher/dev.vulcanlauncher.MainActivity}" drawable="vulcan" name="Vulcan" />
 </resources>
